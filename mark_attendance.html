@@ -1,0 +1,15 @@
+<h2>Mark Attendance</h2>
+<form method="post">
+    <select name="student">
+        {% for s in students %}
+        <option value="{{s[0]}}">{{s[1]}} ({{s[2]}})</option>
+        {% endfor %}
+    </select><br><br>
+
+    <select name="status">
+        <option>Present</option>
+        <option>Absent</option>
+    </select><br><br>
+
+    <button>Submit</button>
+</form>
